@@ -51,7 +51,8 @@ Deferred to v2 or later: Stripe Connect payments, invoices, CIS tracking, employ
 - Booking (start, end, status, series ID)
 - Job (captured draft, with source and extracted fields)
 - Employer (worker-entered contact in v1; claimable account in v2)
-- Assignment (job to worker, one row per worker per job: offer status, accepted date, rate)
+- Assignment (job to worker, one row per worker per job: offer status, accepted date, rate, planned days and hours)
+- Actual hours record (worker-entered, basis of the invoice; v2)
 - Payment record (v2; card or cash, self-reported flag)
 - Invoice (v2)
 
@@ -96,6 +97,28 @@ Decided:
 Proposed, to confirm:
 - An employer account can have several people on it, such as a site manager and an office admin (v2).
 - A verified flag on employers, which Checkatrade's approach suggests (v2).
+
+## Jobs, assignments and hours (v2)
+Decided:
+- **Two sides, one job:** the employer's job holds what the employer needs: site, trade, date window, workers needed, default rate and rate type. Each worker's assignment holds what that worker is doing: their own days, hours and rate.
+- **Different terms per worker:** an assignment overrides the job's default rate and hours. Two workers on the same five-day contract can have different days, hours and rates.
+- **Worker's booking points back:** the worker's booking is their own record and links to the assignment, if there is one.
+- **Planned and actual hours:** the booking holds planned hours. A separate actual-hours record is pre-filled from the planned hours, so a worker expected to work 10 hours a day sees 10 as the default. The worker changes it only if the day differed. The worker's invoice is built from actual hours.
+- **Employer sees both:** planned hours sit next to invoiced hours, so any difference is visible.
+- **The worker invoices:** an invoice goes from the worker to the employer as a request to approve.
+- **Auto-approve:** if the employer doesn't respond within the window, the invoice is approved automatically.
+- **Responsibility on the employer side:** the employer gets reminders during the window, so checking is their job, not something the app assumes.
+- **Hours flag:** any day over 12 hours is flagged and needs employer approval before payment.
+- **Optional clock in and clock out:** a worker can use it for any job, but it isn't required. Tapping clock in and clock out fills in the actual hours, so the invoice builds from them. Manual hours stay the default.
+- **Works offline:** clock times are stored on the phone and synced later, since sites often have poor signal.
+- **No location tracking:** the clock records times only, not where the worker is.
+
+Proposed, to confirm:
+- The approval window is five working days.
+- A second flag for any assignment more than 10% over its planned hours.
+- Both flag numbers are settings, so they can be tuned after the first users.
+- Auto-approve is agreed when the employer joins, not assumed.
+- Job fields: title, trade, description, site address, start and end dates, workers needed, daily start and finish time, default rate and rate type, site contact, notes, and status (draft, open, filled, cancelled).
 
 ## Employer calendar (v2)
 Decided:
