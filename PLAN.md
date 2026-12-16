@@ -31,7 +31,7 @@ Deferred to v2 or later: Stripe Connect payments, invoices, CIS tracking, employ
   `EXCLUDE USING gist (worker_id WITH =, tstzrange(start_at, end_at) WITH &&) WHERE (status = 'confirmed')`
   This needs the `btree_gist` extension.
 - Availability model: weekly rules with date exceptions for time off and blocked days.
-- Statuses in v1: `confirmed`, `cancelled`. `requested` is added with employer offers in v2.
+- Statuses in v1: `offered`, `confirmed`, `cancelled`. Only `confirmed` blocks the calendar. The v2 employer request status is still to be named, so it doesn't clash with `offered`.
 
 ## Input channels
 - **Share (email):** open the email, share, pick WorkHatch. Works on iPhone through the share extension and on Android through the share target.
@@ -67,6 +67,20 @@ Proposed, to confirm:
 - Each credential has an expiry date, so the app can prompt the worker before a ticket runs out.
 - Uploaded documents are encrypted at rest and covered by the privacy notice.
 - A job holds the site address, a contact person and a notes field (for example, parking or what to bring).
+
+## Booking and job entry
+Decided:
+- **Booking fields:** worker, start, end, status, rate, rate basis, source, series ID, and the original text where the job came from a message.
+- **Status:** a dropdown with three values: offered, confirmed, cancelled. Only confirmed bookings block the calendar.
+- **Rate:** a money field that accepts numbers only, with the £ sign shown. Stored as whole pence so there is no rounding error.
+- **Rate basis:** a dropdown beside the rate with three options: per hour, per day, or fixed price for the whole job.
+- **Source:** manual entry, pasted message, shared email. Employer offer is added in v2.
+- **Original text:** the pasted or shared message stays attached to the booking underneath the fields, so the worker can always check what the app read.
+
+Autofill from pasted or shared text:
+- The app fills in whatever it can find: dates, times, address, contact and rate.
+- Any field it is unsure about is highlighted for the worker to check.
+- The worker fills the gaps, checks the original text, and confirms. Nothing books without that confirmation.
 
 ## Compliance and data protection
 - Forwarded emails and pasted messages are personal data. Before launch, sign a data processing agreement with the LLM provider, set a retention limit on raw captured text, and publish a privacy notice.
