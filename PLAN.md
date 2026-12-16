@@ -82,7 +82,41 @@ Proposed, to confirm:
 
 **Our edge:** job capture from shared emails and messages, booking conflict checks, and offline use on site, built around how trades work.
 
-**To do:** check whether any app already offers job capture from messages for trades in Northern Ireland.
+**Similar apps in Northern Ireland (search, December 2026):** no app built for Northern Ireland tradespeople came up in two searches. The closest tools are UK-wide or UK and Ireland products:
+- **Tradify (UK and Ireland):** job scheduling with Google Calendar sync, double-booking avoidance and invoicing. One 2026 comparison cites £34 per user per month. This is a third-party figure, not checked on the vendor's site.
+- **JayJob (UK):** scheduling and Google Calendar integration for sole traders and small trade businesses, including electricians.
+- **SoloDesks (UK):** quoting, invoicing and job scheduling for solo tradespeople.
+- **Daywork Sheet (UK):** job sheets and invoices, with CIS calculations for self-employed tradespeople. Overlaps with our v2 CIS work.
+- **Checkatrade (UK):** a directory of verified local tradespeople. Closer to our v2 employer marketplace than to the worker planner, but it shows verification sells.
+
+None of these pages mention capturing jobs from shared emails or WhatsApp messages. That matches our edge, but it comes from search results, not a full feature check of each app.
+
+**To do:** check each app's features and current prices on its own site, and check for Northern Ireland-based trades apps that search may have missed.
+
+## Competitor lessons and pricing
+What to take from the apps above, and where we can compete. Features and prices come from search results and need checking on each site.
+
+**Features to match (table stakes):**
+- Calendar sync and a clear weekly schedule, which Tradify and JayJob both offer. Our calendar must work offline on the phone, not only in a browser.
+- Double-booking prevention. We already plan a database rule for confirmed bookings.
+
+**Weaknesses to avoid:**
+- Expensive plans for solo workers. The one price we have (£34 per user per month) is more than many self-employed tradespeople will pay for a planner.
+- Invoicing and CIS depth that adds cost and complexity before the core schedule is working. Defer these to v2 and connect to accounting tools rather than rebuild them.
+- Job entry that means typing everything in. Our share and paste capture is the main reason to choose us.
+
+**Where we can differ:**
+- Focus on the worker taking jobs. Most of the apps above are built for business owners, with quoting, invoicing and customer records. We keep the worker's view simple.
+- Capture jobs from shared emails and WhatsApp messages. The apps above don't mention it, so this leads the pitch and the free test.
+- Offline use on site, built for trades rather than general business admin.
+- Verified credentials later, borrowing the verification idea from Checkatrade for the v2 marketplace.
+
+**Pricing (proposed):**
+- **Testers:** free for the basic users now and for the 20-worker pilot.
+- **Initial rollout:** about £5 per month for the base plan, which covers the calendar, manual booking and job capture. This is well under the competitor price above.
+- **Later:** raise toward about £10 per month as offline sync, credentials and more capture features are in use. Early users keep their rate (grandfathering), to be decided before launch.
+- **Pricing per worker:** one plan per worker, not per seat.
+- **Check before fixing a price:** the cost of each LLM extraction, which rises with use, and the Apple and Google store commission, both of which come out of a £5 plan.
 
 ## Funding
 Ranked by when each option is realistic. Amounts and rules to be checked on each official site before applying.
@@ -107,7 +141,7 @@ Needs a co-founder on the team before the application.
 
 ## Open questions
 - Confirm the Expo share extension approach on iPhone before committing to the milestone.
-- Pricing and who pays: worker, employer or both.
+- Pricing: proposed as free for testers, about £5 per month at rollout, rising toward £10 (see Competitor lessons and pricing). Still open: the LLM cost per capture, store fees, grandfathering, and whether employers pay later.
 - How much extracted data needs correction before workers trust the drafts.
 - Name clearance: "WorkHatch" sits near WORKHAWK, a UK trademark application for tradespeople's software, and HATCH WORKS LTD, a registered company. Get a trade mark clearance before public launch.
 
