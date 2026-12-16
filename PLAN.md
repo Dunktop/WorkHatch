@@ -30,7 +30,9 @@ Deferred to v2 or later: Stripe Connect payments, invoices, CIS tracking, employ
 - Overlap rule: a Postgres exclusion constraint applies only to confirmed bookings, so requested or cancelled jobs don't block the calendar:
   `EXCLUDE USING gist (worker_id WITH =, tstzrange(start_at, end_at) WITH &&) WHERE (status = 'confirmed')`
   This needs the `btree_gist` extension.
-- Availability model: weekly rules with date exceptions for time off and blocked days.
+- Availability model: date-based. Each day is marked free, busy or off, with optional times. Booked days show as busy automatically, so the worker only marks the rest.
+- Shortcuts on top of the date view: copy last week, or a repeating rota pattern (for example, early one week and late the next). Weekends are treated like any other day.
+- Clock in and clock out can also fill in a day's times on the calendar.
 - Statuses in v1: `offered`, `confirmed`, `cancelled`. Only `confirmed` blocks the calendar. The v2 employer request status is still to be named, so it doesn't clash with `offered`.
 
 ## Input channels
@@ -179,6 +181,8 @@ What to take from the apps above, and where we can compete. Features and prices 
 - **Check before fixing a price:** the cost of each LLM extraction, which rises with use, and the Apple and Google store commission, both of which come out of a £5 plan.
 
 ## Funding
+Parked for now. Work resumes once more of the application is built. Queen's (QUest) waits on a personal contact whose partner works there, and Ulster Enterprise Hub waits because its funding isn't open at present.
+
 Ranked by when each option is realistic. Amounts and rules to be checked on each official site before applying.
 1. **Prince's Trust Explore Enterprise Course (free, now):** up to seven online sessions covering business plans and cashflow, for people aged 18 to 30. Completing it unlocks a Test My Business Idea grant of up to £500. Confirm with the Ulster contact that it runs the same way in Northern Ireland. The founder reports it does; I haven't verified this.
 2. **Techstart Proof of Concept Grant (next round likely spring 2027, unconfirmed):** non-dilutive grant for prototype development, market research and market validation. Open to sole traders, partnerships and limited companies based in Northern Ireland. The Concept Grant amount is listed as £10,000 or £15,000 depending on source, and the Concept Plus grant as up to £30,000 to £35,000, so check the current figures with Techstart. It's competitive, with a pitch session for eligible applicants.
