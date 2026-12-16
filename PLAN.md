@@ -210,6 +210,15 @@ Working back from last year's stage 1 window opening in late March. The build is
 
 Needs a co-founder on the team before the application.
 
+## Later: job search for workers (v3)
+Decided:
+- **Design now, build later:** the UX designs include a page for job search, so the feature is visible in the design. No search functions are built until several employers are on the app, since there is nothing to search before then.
+- **Job search:** workers browse open jobs by trade, area and dates.
+- **Fit with the calendar:** open jobs that fit the worker's free days are flagged.
+
+Proposed, to confirm:
+- Company search, with verified employers ranked first. It comes after job search, since verification matters more there.
+
 ## Open questions
 - Confirm the Expo share extension approach on iPhone before committing to the milestone.
 - Pricing: proposed as free for testers, about £5 per month at rollout, rising toward £10 (see Competitor lessons and pricing). Still open: the LLM cost per capture, store fees, grandfathering, and whether employers pay later.
