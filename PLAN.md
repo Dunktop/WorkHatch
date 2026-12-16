@@ -114,6 +114,13 @@ Decided:
 - **Optional clock in and clock out:** a worker can use it for any job, but it isn't required. Tapping clock in and clock out fills in the actual hours, so the invoice builds from them. Manual hours stay the default.
 - **Works offline:** clock times are stored on the phone and synced later, since sites often have poor signal.
 - **No location tracking:** the clock records times only, not where the worker is.
+- **One-tap day entry:** the default hours for a day come from the booked job (for example, 8 or 10 hours). For a normal day, the worker confirms with one tap.
+- **Adjusting:** if the day was different, plus and minus buttons move the hours in half-hour steps, so no typing is needed. The same works when the worker taps a day on the calendar.
+- **End-of-day notification:** the worker gets a notification to confirm the day's hours.
+- **Unconfirmed days:** if the worker doesn't confirm, the planned hours are confirmed automatically. The 12-hour flag still applies.
+
+Proposed, to confirm:
+- The worker picks the notification time, since finish times vary on site.
 
 Proposed, to confirm:
 - The approval window is five working days.
