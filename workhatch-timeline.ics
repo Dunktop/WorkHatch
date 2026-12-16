@@ -1,0 +1,73 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//WorkHatch//Timeline//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:WorkHatch Timeline
+X-WR-TIMEZONE:Europe/London
+BEGIN:VEVENT
+UID:workhatch-check-funding-sites-2027@workhatch
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Check Santander X and Techstart sites for 2027 dates
+DESCRIPTION:Confirm application windows. Both are unconfirmed.
+END:VEVENT
+BEGIN:VEVENT
+UID:workhatch-prince-trust-course-2027@workhatch
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Prince's Trust Explore course starts (TBC)
+DESCRIPTION:Free course, up to seven online sessions. Start date to be confirmed.
+END:VEVENT
+BEGIN:VEVENT
+UID:workhatch-backend-calendar-2027@workhatch
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270201
+SUMMARY:WorkHatch: backend, data model and calendar
+DESCRIPTION:Overlap rule in place. Target month one.
+END:VEVENT
+BEGIN:VEVENT
+UID:workhatch-mobile-offline-2027@workhatch
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270301
+SUMMARY:WorkHatch: mobile app with offline calendar
+DESCRIPTION:Target month two.
+END:VEVENT
+BEGIN:VEVENT
+UID:workhatch-paste-demo-2027@workhatch
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270316
+SUMMARY:WorkHatch: paste-based job capture demo
+DESCRIPTION:Demo with the two existing users.
+END:VEVENT
+BEGIN:VEVENT
+UID:workhatch-techstart-2027@workhatch
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Techstart Proof of Concept round opens (TBC)
+DESCRIPTION:Estimate only. Last round closed 21 April 2026. Check the Techstart site.
+END:VEVENT
+BEGIN:VEVENT
+UID:workhatch-santander-2027@workhatch
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270401
+SUMMARY:Santander X University application window (TBC)
+DESCRIPTION:Needs a team of two, a working prototype, and a member who graduated in the last five years. 2027 dates unconfirmed.
+END:VEVENT
+BEGIN:VEVENT
+UID:workhatch-pilot-2027@workhatch
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270601
+SUMMARY:WorkHatch: iPhone and Android share extensions, then pilot with about 20 workers
+DESCRIPTION:Use TestFlight and Google Play internal testing.
+END:VEVENT
+BEGIN:VEVENT
+UID:workhatch-invent-2027@workhatch
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270601
+SUMMARY:INVENT applications may open (TBC)
+DESCRIPTION:Estimate only. Past openings ranged from February to May. Needs a basic prototype.
+END:VEVENT
+END:VCALENDAR
