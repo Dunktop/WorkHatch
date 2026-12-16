@@ -73,6 +73,17 @@ Proposed, to confirm:
 - CIS: track deductions and verification status in v2. Don't calculate deductions until an accountant has reviewed the rules for this app.
 - Invoices (v2): check numbering and VAT threshold rules before building them.
 
+## Competition
+- **WorkHawk (UK trademark application):** invoicing, quoting, expense tracking and business administration for self-employed tradespeople. Overlaps with our v2 invoicing, not with the calendar or job capture. A name conflict risk as well as a competitor.
+- **WorkHive (UK trademark application):** broad business software, including scheduling and workforce management software. Not trades-specific, but it sits in the same space as the calendar.
+- **QuickBooks:** strong for invoicing, payroll and CIS, but the self-employed plan is limited, lower tiers lack recurring invoices, and bank imports can be unreliable. Our v2 plan could export to QuickBooks rather than rebuild accounting features.
+- **Indeed:** the largest pool of candidates and quick to post to, but reviewers report floods of underqualified applicants, budgets that run out quickly and scam risk. Lesson for our employer marketplace: verified workers matter more than volume.
+- **Generic calendars:** free and familiar, but they don't capture jobs from emails or WhatsApp messages or prevent double bookings across sources.
+
+**Our edge:** job capture from shared emails and messages, booking conflict checks, and offline use on site, built around how trades work.
+
+**To do:** check whether any app already offers job capture from messages for trades in Northern Ireland.
+
 ## Funding
 Ranked by when each option is realistic. Amounts and rules to be checked on each official site before applying.
 1. **Prince's Trust Explore Enterprise Course (free, now):** up to seven online sessions covering business plans and cashflow, for people aged 18 to 30. Completing it unlocks a Test My Business Idea grant of up to £500. Confirm with the Ulster contact that it runs the same way in Northern Ireland. The founder reports it does; I haven't verified this.
