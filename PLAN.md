@@ -73,7 +73,7 @@ Proposed, to confirm:
 - CIS: track deductions and verification status in v2. Don't calculate deductions until an accountant has reviewed the rules for this app.
 - Invoices (v2): check numbering and VAT threshold rules before building them.
 
-## Competition
+## Market research
 - **WorkHawk (UK trademark application):** invoicing, quoting, expense tracking and business administration for self-employed tradespeople. Overlaps with our v2 invoicing, not with the calendar or job capture. A name conflict risk as well as a competitor.
 - **WorkHive (UK trademark application):** broad business software, including scheduling and workforce management software. Not trades-specific, but it sits in the same space as the calendar.
 - **QuickBooks:** strong for invoicing, payroll and CIS, but the self-employed plan is limited, lower tiers lack recurring invoices, and bank imports can be unreliable. Our v2 plan could export to QuickBooks rather than rebuild accounting features.
