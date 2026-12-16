@@ -61,15 +61,16 @@ Deferred to v2 or later: Stripe Connect payments, invoices, CIS tracking, employ
 
 ## Funding
 Ranked by when each option is realistic. Amounts and rules to be checked on each official site before applying.
-1. **Start Up Loan (available now):** a personal, unsecured loan of £500 to £25,000 for the business, with mentoring included. Borrow only the lean amount. The rate needs confirming: sources give 6% and 7.5%.
-2. **QUest (Queen's University):** up to £10,000 for teams with a current Queen's student or a graduate from the last five years. A 2019 co-founder probably falls outside that window, so confirm with QUBIS (email drafted).
-3. **Santander X UK Awards, University category (target 2027):** equity-free prize of up to £20,000. Needs a team of two or more, a working prototype, and one member who graduated in the last five years (the founder's 2023 MSc qualifies). The 2026 round is closed; the 2027 round is unconfirmed.
-4. **Business Innovation Grant (Invest NI):** up to £20,000. Closed for 2026; watch for the next round.
-5. **Bank business loan:** last, since banks usually want trading history and often security.
+1. **Prince's Trust Explore Enterprise Course (free, now):** up to seven online sessions covering business plans and cashflow, for people aged 18 to 30. Completing it unlocks a Test My Business Idea grant of up to £500. Confirm with the Ulster contact that it runs the same way in Northern Ireland. The founder reports it does; I haven't verified this.
+2. **Start Up Loan (available now):** a personal, unsecured loan of £500 to £25,000 for the business, with mentoring included. Borrow only the lean amount. The rate needs confirming: sources give 6% and 7.5%. The Prince's Trust loans come through the same scheme, so check whether you can use both.
+3. **QUest (Queen's University):** up to £10,000 for teams with a current Queen's student or a graduate from the last five years. A 2019 co-founder probably falls outside that window, so confirm with QUBIS (email drafted).
+4. **Santander X UK Awards, University category (target 2027):** equity-free prize of up to £20,000. Needs a team of two or more, a working prototype, and one member who graduated in the last five years (the founder's 2023 MSc qualifies). The 2026 round is closed; the 2027 round is unconfirmed.
+5. **Business Innovation Grant (Invest NI):** up to £20,000. Closed for 2026; watch for the next round.
+6. **Bank business loan:** last, since banks usually want trading history and often security.
 
 ## Timeline to the Santander X application (target: late March 2027, unconfirmed)
 Working back from last year's stage 1 window opening in late March. The build is compressed, so the pilot waits until after the application.
-- **January:** backend, data model and calendar. Overlap rule in place.
+- **January:** backend, data model and calendar. Overlap rule in place. Run the Prince's Trust course alongside, to build the business plan and cashflow forecast.
 - **February:** mobile app, including offline calendar use.
 - **Early March:** paste-based job capture, with a demo the two existing users can try.
 - **Late March:** apply, if the window opens. Check the Santander X site in the new year.
