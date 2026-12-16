@@ -54,6 +54,20 @@ Deferred to v2 or later: Stripe Connect payments, invoices, CIS tracking, employ
 - Payment record (v2; card or cash, self-reported flag)
 - Invoice (v2)
 
+## Worker data model
+Decided:
+- A worker can hold more than one trade. Trades are their own list, and each worker links to as many as they like (for example, electrician and labourer).
+- Pay rate belongs to the booking, not the worker profile, because rates differ between jobs. The employer or worker sets it when the job is assigned.
+- Credentials (cards and tickets) can be uploaded to the worker's profile. They are private by default and are never visible without permission.
+- Sharing is per employer, not per job. A worker shares specific documents with an employer once, and that covers all jobs with them.
+- A worker can revoke an employer's access at any time.
+- A sharing record links one worker, one employer and the specific documents, and stores consent.
+
+Proposed, to confirm:
+- Each credential has an expiry date, so the app can prompt the worker before a ticket runs out.
+- Uploaded documents are encrypted at rest and covered by the privacy notice.
+- A job holds the site address, a contact person and a notes field (for example, parking or what to bring).
+
 ## Compliance and data protection
 - Forwarded emails and pasted messages are personal data. Before launch, sign a data processing agreement with the LLM provider, set a retention limit on raw captured text, and publish a privacy notice.
 - CIS: track deductions and verification status in v2. Don't calculate deductions until an accountant has reviewed the rules for this app.
