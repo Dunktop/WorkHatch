@@ -97,6 +97,14 @@ Proposed, to confirm:
 - An employer account can have several people on it, such as a site manager and an office admin (v2).
 - A verified flag on employers, which Checkatrade's approach suggests (v2).
 
+## Employer calendar (v2)
+Decided:
+- **Month view:** each job is a bar that spans its dates.
+- **Stacking:** overlapping jobs sit in separate rows, one above the other.
+- **Day view:** tapping a day lists that day's jobs, with the workers on each and whether each has confirmed or not yet answered.
+- **Status colour:** bars and assignments are coloured by status, so a gap in cover stands out.
+- **Cover count:** each job bar shows how many workers are filled out of how many are needed. This needs a "workers needed" field on the job.
+
 ## Compliance and data protection
 - Forwarded emails and pasted messages are personal data. Before launch, sign a data processing agreement with the LLM provider, set a retention limit on raw captured text, and publish a privacy notice.
 - CIS: track deductions and verification status in v2. Don't calculate deductions until an accountant has reviewed the rules for this app.
