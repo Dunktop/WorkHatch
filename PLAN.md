@@ -65,8 +65,9 @@ Ranked by when each option is realistic. Amounts and rules to be checked on each
 2. **Start Up Loan (available now):** a personal, unsecured loan of £500 to £25,000 for the business, with mentoring included. Borrow only the lean amount. The rate needs confirming: sources give 6% and 7.5%. The Prince's Trust loans come through the same scheme, so check whether you can use both.
 3. **QUest (Queen's University):** up to £10,000 for teams with a current Queen's student or a graduate from the last five years. A 2019 co-founder probably falls outside that window, so confirm with QUBIS (email drafted).
 4. **Santander X UK Awards, University category (target 2027):** equity-free prize of up to £20,000. Needs a team of two or more, a working prototype, and one member who graduated in the last five years (the founder's 2023 MSc qualifies). The 2026 round is closed; the 2027 round is unconfirmed.
-5. **Business Innovation Grant (Invest NI):** up to £20,000. Closed for 2026; watch for the next round.
-6. **Bank business loan:** last, since banks usually want trading history and often security.
+5. **INVENT (Catalyst, Northern Ireland; 2027 dates unconfirmed):** a share of a prize fund that was £55,000 in past editions, with £5,000 per category winner and £20,000 for the overall winner. Needs only a basic prototype and a Northern Ireland-based founder team with no more than five paid employees (2024 terms). Past openings have ranged from February to May, so treat it as a second application alongside Santander X.
+6. **Business Innovation Grant (Invest NI):** up to £20,000. Closed for 2026; watch for the next round.
+7. **Bank business loan:** last, since banks usually want trading history and often security.
 
 ## Timeline to the Santander X application (target: late March 2027, unconfirmed)
 Working back from last year's stage 1 window opening in late March. The build is compressed, so the pilot waits until after the application.
