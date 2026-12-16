@@ -50,7 +50,8 @@ Deferred to v2 or later: Stripe Connect payments, invoices, CIS tracking, employ
 - Availability rule and availability exception
 - Booking (start, end, status, series ID)
 - Job (captured draft, with source and extracted fields)
-- Employer (v2)
+- Employer (worker-entered contact in v1; claimable account in v2)
+- Assignment (job to worker, one row per worker per job: offer status, accepted date, rate)
 - Payment record (v2; card or cash, self-reported flag)
 - Invoice (v2)
 
@@ -81,6 +82,20 @@ Autofill from pasted or shared text:
 - The app fills in whatever it can find: dates, times, address, contact and rate.
 - Any field it is unsure about is highlighted for the worker to check.
 - The worker fills the gaps, checks the original text, and confirms. Nothing books without that confirmation.
+
+## Employers and assignments
+Decided:
+- **Workers don't need an employer.** Every record can be created by the worker alone: bookings, jobs, rates, and employer contacts. An employer is optional, and nothing in v1 requires one to be on the app.
+- **Employer record:** in v1, the worker can add an employer as a contact (name, type, contact details, notes). In v2, the employer can claim that record and manage their own account. Jobs and bookings the worker created earlier are then linked to the employer's real account.
+- **One employer, many jobs:** an employer has many jobs (one to many).
+- **Jobs and workers:** a job can have many workers, and a worker can be on many jobs (many to many).
+- **Assignment record:** between a job and a worker sits an assignment, with one row per worker per job. It holds the offer status, the accepted date, and that worker's rate, since two workers on the same job can be paid differently.
+- **Booking from assignment:** when an assignment is accepted, it creates the booking on the worker's calendar.
+- **Visibility:** an employer only sees what the worker has chosen to share with them.
+
+Proposed, to confirm:
+- An employer account can have several people on it, such as a site manager and an office admin (v2).
+- A verified flag on employers, which Checkatrade's approach suggests (v2).
 
 ## Compliance and data protection
 - Forwarded emails and pasted messages are personal data. Before launch, sign a data processing agreement with the LLM provider, set a retention limit on raw captured text, and publish a privacy notice.
