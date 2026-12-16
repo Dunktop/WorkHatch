@@ -59,6 +59,24 @@ Deferred to v2 or later: Stripe Connect payments, invoices, CIS tracking, employ
 - CIS: track deductions and verification status in v2. Don't calculate deductions until an accountant has reviewed the rules for this app.
 - Invoices (v2): check numbering and VAT threshold rules before building them.
 
+## Funding
+Ranked by when each option is realistic. Amounts and rules to be checked on each official site before applying.
+1. **Start Up Loan (available now):** a personal, unsecured loan of £500 to £25,000 for the business, with mentoring included. Borrow only the lean amount. The rate needs confirming: sources give 6% and 7.5%.
+2. **QUest (Queen's University):** up to £10,000 for teams with a current Queen's student or a graduate from the last five years. A 2019 co-founder probably falls outside that window, so confirm with QUBIS (email drafted).
+3. **Santander X UK Awards, University category (target 2027):** equity-free prize of up to £20,000. Needs a team of two or more, a working prototype, and one member who graduated in the last five years (the founder's 2023 MSc qualifies). The 2026 round is closed; the 2027 round is unconfirmed.
+4. **Business Innovation Grant (Invest NI):** up to £20,000. Closed for 2026; watch for the next round.
+5. **Bank business loan:** last, since banks usually want trading history and often security.
+
+## Timeline to the Santander X application (target: late March 2027, unconfirmed)
+Working back from last year's stage 1 window opening in late March. The build is compressed, so the pilot waits until after the application.
+- **January:** backend, data model and calendar. Overlap rule in place.
+- **February:** mobile app, including offline calendar use.
+- **Early March:** paste-based job capture, with a demo the two existing users can try.
+- **Late March:** apply, if the window opens. Check the Santander X site in the new year.
+- **After applying:** share extension on iPhone and Android, then the 20-worker pilot through TestFlight and Google Play internal testing.
+
+Needs a co-founder on the team before the application.
+
 ## Open questions
 - Confirm the Expo share extension approach on iPhone before committing to the milestone.
 - Pricing and who pays: worker, employer or both.
