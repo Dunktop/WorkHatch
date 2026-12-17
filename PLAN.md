@@ -131,6 +131,23 @@ Proposed, to confirm:
 - Auto-approve is agreed when the employer joins, not assumed.
 - Job fields: title, trade, description, site address, start and end dates, workers needed, daily start and finish time, default rate and rate type, site contact, notes, and status (draft, open, filled, cancelled).
 
+## Guest invoice and payment (v2)
+Decided:
+- **Covers all self-employed trades:** the flow works for any trade, such as a mechanic, plumber or electrician, not only building work.
+- **Two screens:** first the itemised invoice (job, hours, rate and total), so the guest sees what they are paying for. Then a payment screen that takes the card through Stripe.
+- **Small jobs:** below £300, the guest pays on the invoice at the end of the job. No money is held, and the seven-day rule doesn't apply because payment is immediate.
+- **Larger jobs:** at £300 or more, Stripe authorises the card when the job is booked. This reserves the amount without taking it. The money is captured when the work is approved, or automatically after seven days if the guest doesn't respond.
+- **Threshold is a setting:** the £300 cut-off can be changed once real jobs come in.
+
+Notes for the build:
+- Card authorisations expire, so a long job may need a fresh authorisation before the money is captured.
+
+Open, not yet decided:
+- **Card fees:** someone has to cover the cost of card payments. This needs deciding alongside the £5 price.
+- **Disputes:** who decides when a worker and a guest disagree, and how long each side has to add notes.
+- **Guest cap:** whether guest jobs have a maximum amount, since the app knows less about guests than about full employers.
+- **Legal review:** the terms and the automatic payment rules need a solicitor's check before launch (see Compliance).
+
 ## Employer calendar (v2)
 Decided:
 - **Month view:** each job is a bar that spans its dates.
@@ -222,6 +239,17 @@ Working back from last year's stage 1 window opening in late March. The build is
 - **After applying:** share extension on iPhone and Android, then the 20-worker pilot through TestFlight and Google Play internal testing.
 
 Needs a co-founder on the team before the application.
+
+## Customer job requests (proposed, v2)
+Source: a mechanic the founder spoke with, who asked for this. Not yet tested with other users.
+- **Request form:** a customer fills in a form describing what they need, before any booking exists.
+- **Inquiry step:** the request sits between a customer's enquiry and the booking. Nothing is booked until the worker accepts.
+- **Worker's reply:** the worker adds a timeframe and an estimate of how long the job will take.
+- **Automated replies:** common questions get an automatic answer, so the worker doesn't retype the same information.
+- **Shareable link:** each worker gets a link to their request form, which customers can use directly.
+- **Wider market:** this takes WorkHatch beyond contract work to any self-employed trade, such as mechanics.
+
+This links to the guest invoice route: a customer who makes a request can be a guest who pays by card.
 
 ## Later: job search for workers (v3)
 Decided:
