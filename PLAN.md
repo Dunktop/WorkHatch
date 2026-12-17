@@ -270,6 +270,27 @@ Decided:
 Proposed, to confirm:
 - Company search, with verified employers ranked first. It comes after job search, since verification matters more there.
 
+## Firm and maybe features
+**Firm (build these):**
+- Calendar with date-based availability
+- Job capture from pasted messages and shared emails, with the review and confirm step
+- Quick hours entry, with one-tap day confirmation
+- Basic invoicing
+
+**Maybe (decide after testing with the first users and legal review):**
+- Auto-approval of invoices after seven days (see the risks below)
+- Guaranteed payment and the card hold on bigger jobs (needs legal checks)
+- Reliability rating for workers (needs rules so it can't be gamed)
+- Job search for workers (waits until several employers are on the app)
+- Company search (after job search, with verified employers first)
+
+**Risks to keep in view:**
+- **Auto-approval enforceability:** it only holds if the employer agreed clearly at sign-up, with a tick box and plain terms. A bank can still reverse a card charge, so it's a strong nudge, not a guarantee. Keep a log of reminders, dates and what the employer saw. This is general information, not legal advice, and needs a solicitor's review.
+- **Scope:** the plan is large for one person alongside a day job. Version two should not start before version one has been tested with real users.
+- **Extraction errors:** an LLM can get dates or places wrong, and a wrong date is costly. The review step must make correcting a field quick.
+- **Unproven assumptions:** that workers will pay about £5 a month, and that employers will sign up and put a card on file. The survey and the first testers should test both.
+- **Stripe Connect:** each worker connects their own Stripe account, so onboarding adds steps. The percentage is set in code, but the card fee rules and Stripe's current UK pricing need checking before the numbers are fixed.
+
 ## Open questions
 - Confirm the Expo share extension approach on iPhone before committing to the milestone.
 - Pricing: proposed as free for testers, about £5 per month at rollout, rising toward £10 (see Competitor lessons and pricing). Still open: the LLM cost per capture, store fees, grandfathering, and whether employers pay later.
