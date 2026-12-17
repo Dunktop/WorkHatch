@@ -192,6 +192,16 @@ What this means for the plan:
 - A reliability rating needs clear rules, such as completed jobs, turn-up and feedback from employers, so it can't be gamed or used unfairly. Proposed for v2 or v3.
 - Guaranteed payment isn't decided. Promising it would mean holding or guaranteeing money, which needs a payments and legal check before any claim is made.
 
+## Ethos and pricing model (proposed, to test)
+**Ethos:** the self-employed person needs to succeed first. WorkHatch succeeds second. Design and pricing decisions are judged against this. If a choice helps us at the worker's expense, it doesn't go in.
+
+**Pricing model:**
+- **Subscription is the base:** free for testers, about £5 a month at rollout, rising toward £10 later.
+- **Percentage on card payments, on top of the subscription:** none on jobs under £300. On jobs of £300 or more, about 1%, capped at about £25 per job. This is a bonus, not the main income.
+- **Cash jobs** carry no percentage, since nothing passes through the app.
+- **Keep the total light:** the aim is no more than about 2% on top of Stripe's own card fees, which are charged separately. Check current Stripe rates on its site before setting the figures.
+- **Test before fixing:** the percentage and cap are tested with the survey (question 16) and with the first users, before anything is locked in.
+
 ## Competitor lessons and pricing
 What to take from the apps above, and where we can compete. Features and prices come from search results and need checking on each site.
 

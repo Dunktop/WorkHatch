@@ -24,13 +24,14 @@ WorkHatch is a planning app being designed for self-employed tradespeople in Nor
 
 ## Price
 15. What would you expect to pay per month for an app like this? (Free only, up to £5, £5 to £10, more than £10, not sure)
+16. If the app took a small percentage (about 1%, with a cap) only on card payments for jobs over £300, how would you feel? (Fine, fine if the app is good, it would stop me using it, not sure)
 
 ## Trust and verification
-16. Would you verify your qualifications or insurance to show customers you're authorised? (Yes, maybe, no)
-17. If you did, what would you be comfortable sharing? (Certificates, insurance, trade card, none)
-18. Would you be comfortable with a reliability rating visible to employers? (Yes, maybe, no)
+17. Would you verify your qualifications or insurance to show customers you're authorised? (Yes, maybe, no)
+18. If you did, what would you be comfortable sharing? (Certificates, insurance, trade card, none)
+19. Would you be comfortable with a reliability rating visible to employers? (Yes, maybe, no)
 
 ## Last question
-19. Is there anything you'd want from a planning or job app that we haven't covered?
+20. Is there anything you'd want from a planning or job app that we haven't covered?
 
 Optional: if you're happy to be contacted about a short follow-up, leave your name and email. This is not required.
