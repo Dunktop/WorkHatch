@@ -99,6 +99,8 @@ Decided:
 Proposed, to confirm:
 - An employer account can have several people on it, such as a site manager and an office admin (v2).
 - A verified flag on employers, which Checkatrade's approach suggests (v2).
+- A light-touch option for one-off employers, such as a householder with a single job. They can add a job and pay without setting up a full company profile, and they stay on the app as a small user rather than a full employer account.
+- **Guest employer route (proposed):** the worker starts it by sending the guest a link. The guest confirms the job and pays by card. The only details needed are a name, email and payment method. No profile is created. The card stays on file, so the seven-day payment rule still applies.
 
 ## Jobs, assignments and hours (v2)
 Decided:
@@ -123,7 +125,7 @@ Proposed, to confirm:
 - The worker picks the notification time, since finish times vary on site.
 
 Proposed, to confirm:
-- The approval window is five working days.
+- The approval window is seven days from invoice to automatic payment (replacing the earlier five working days). The employer's payment method is on file before they can post a job. They can decline an invoice with a reason, and a declined invoice goes to a dispute step, so one tap can't wipe out a worker's pay. This needs a solicitor's review (see Compliance).
 - A second flag for any assignment more than 10% over its planned hours.
 - Both flag numbers are settings, so they can be tuned after the first users.
 - Auto-approve is agreed when the employer joins, not assumed.
@@ -141,6 +143,7 @@ Decided:
 - Forwarded emails and pasted messages are personal data. Before launch, sign a data processing agreement with the LLM provider, set a retention limit on raw captured text, and publish a privacy notice.
 - CIS: track deductions and verification status in v2. Don't calculate deductions until an accountant has reviewed the rules for this app.
 - Invoices (v2): check numbering and VAT threshold rules before building them.
+- Automatic payment (v2): a solicitor should review the terms employers agree to at sign-up, the decline and dispute process, and consumer protection rules, before any employer's payment method is charged. The aim is to avoid any suggestion that the app takes money unfairly.
 
 ## Market research
 - **WorkHawk (UK trademark application):** invoicing, quoting, expense tracking and business administration for self-employed tradespeople. Overlaps with our v2 invoicing, not with the calendar or job capture. A name conflict risk as well as a competitor.
@@ -161,6 +164,16 @@ Decided:
 None of these pages mention capturing jobs from shared emails or WhatsApp messages. That matches our edge, but it comes from search results, not a full feature check of each app.
 
 **To do:** check each app's features and current prices on its own site, and check for Northern Ireland-based trades apps that search may have missed.
+
+**Feedback from an existing user (December 2026):**
+- Some apps they've used let the employer send jobs straight to the phone. Currently they get a PDF each day, sent to them by the employer.
+- A strong market is subcontractors who want reliable work with guaranteed payment, and employers who want subbies they can trust to do good work, not just turn up for pay day.
+- They suggest a visible reliability rating on each worker, so employers can see who is dependable.
+
+What this means for the plan:
+- Employer-sent offers replace the daily PDF. This belongs with employer accounts in v2 (see Employers and assignments).
+- A reliability rating needs clear rules, such as completed jobs, turn-up and feedback from employers, so it can't be gamed or used unfairly. Proposed for v2 or v3.
+- Guaranteed payment isn't decided. Promising it would mean holding or guaranteeing money, which needs a payments and legal check before any claim is made.
 
 ## Competitor lessons and pricing
 What to take from the apps above, and where we can compete. Features and prices come from search results and need checking on each site.
